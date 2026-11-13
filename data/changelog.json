@@ -4430,5 +4430,149 @@
         "issue_id": 0,
         "comment": "This build makes hMailServer write SQL Compact database changes to disk once a second. It works around a bug in SQL Compact where changes are sometimes never written to disk, so that they are lost if the server stops without a normal shutdown, for example after a crash or power loss. Only installations that use the built-in SQL Compact database are affected.",
         "date": "2026-11-01 20:45:00"
+    },
+    {
+        "id": 567,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "IMAP: FETCH could read and return out-of-bounds data.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 568,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "IMAP: SETACL, GETQUOTAROOT and SORT with unbalanced parentheses caused out-of-bounds reads.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 569,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "IMAP: Literal sizes were not limited, allowing unbounded memory use.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 570,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "IMAP: APPEND with a date missing seconds caused an exception.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 571,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "SQL injection vulnerability when using MySQL/PostgreSQL.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 572,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "DKIM: A key record in test mode (t=y) turned a failed verification into Pass.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 573,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "DKIM: Out-of-range vector access when c= ends with a slash.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 574,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "MIME: Deeply nested messages could cause a stack overflow.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 575,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "SMTP: Attachment blocking missed attachments in forwarded or deeply nested messages.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 576,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "SMTP: A negative X-hMailServer-LoopCount header from the sender bypassed the forward loop limit.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 577,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "AntiVirus: ClamAV/ClamWin scan errors caused messages to be treated as clean.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 578,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "AntiVirus: Strip attachments kept the virus when it was in the first or only part of the message.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 579,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "SpamAssassin: Invalid responses could cause unbounded reads.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 580,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "External POP3 fetching: Oversized server responses could cause unbounded memory use.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 581,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "COM API: Rules, rule actions, criteria and fetch accounts could be moved to other accounts by changing AccountID/RuleID.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 582,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "WebAdmin: CSRF and session fixes.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 583,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "The BlockedIPHoldSeconds setting has been removed. Holding blocked connections tied up the server more than the client.",
+        "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 584,
+        "version": "5.7.2",
+        "build": 3164,
+        "issue_id": 0,
+        "comment": "Breaking change: IMAP master user: if no domain is specified, the default domain is used. To log on to accounts in other domains, specify the master user's full email address.",
+        "date": "2026-11-13 16:06:00"
     }
 ]
