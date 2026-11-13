@@ -14,7 +14,9 @@
         <div class="row">
             <div class="col-md-6">
                 <p>
-                    hMailServer is a free, open source, e-mail server for Microsoft Windows. It's used by Internet service providers, companies, governments, schools and enthusiasts in all parts of the world.
+                    hMailServer is a free, open source, e-mail server for Microsoft Windows.
+                    <br/><br/>
+                    The project started in the early 2000s as a one-person effort and was later released as open source. Today it's maintained by a small community of volunteers, and used by people all over the world. It works well for small and medium setups. If you need commercial support or fast security updates, a commercially supported mail server may be a better fit.
                     <br/><br/>
                     It supports the common e-mail protocols (IMAP, SMTP and POP3) and can easily be integrated with many existing web mail systems. It has flexible score-based spam protection and can attach to your virus scanner to scan all incoming and outgoing email.
                 </p>

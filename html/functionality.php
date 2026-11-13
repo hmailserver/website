@@ -15,7 +15,7 @@
         <div class="row">
             <div class="col-md-6">
                 <p>
-                    hMailServer provides all of the important functionality you need to run your own e-mail server. As a user of hMailServer, you get continuous updates and great support from other users and developers in the forum.
+                    hMailServer provides all of the important functionality you need to run your own e-mail server. hMailServer is maintained by a small community of volunteers, and help is available from other users and developers in the forum. If you need commercial support or fast security updates, a commercially supported mail server may be a better fit.
                     <br/><br/>
                     hMailServer is a free and <a href="https://github.com/hmailserver/hmailserver/">open source</a> product. Free when it comes to the price, and free when it comes to how you can use or distribute it. hMailServer supports the open email standards POP3, SMTP and IMAP4. This makes the server compatible with most email clients available.
                     <br/>

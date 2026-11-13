@@ -26,6 +26,8 @@
     <div class="container">
         <div class="row">
             <div class="col-md-12">
+                <p>hMailServer is maintained by a small community of volunteers. There is no commercial support or guaranteed response time for security issues. Help is available in the <a href="https://forum.hmailserver.com/">forum</a>.</p>
+
                 <h3>Latest version</h3>
                 <ul>
                     <?php if ($latest_stable !== null): ?>
