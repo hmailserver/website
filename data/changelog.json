@@ -4574,5 +4574,13 @@
         "issue_id": 0,
         "comment": "Breaking change: IMAP master user: if no domain is specified, the default domain is used. To log on to accounts in other domains, specify the master user's full email address.",
         "date": "2026-11-13 16:06:00"
+    },
+    {
+        "id": 585,
+        "version": "5.7.3",
+        "build": 3176,
+        "issue_id": 0,
+        "comment": "OpenSSL updated to 3.5.10.",
+        "date": "2026-12-02 11:17:00"
     }
 ]

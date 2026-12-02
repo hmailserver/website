@@ -1498,5 +1498,17 @@
         "date": "2026-11-13",
         "counter_baseline": 0,
         "github_baseline": 0
+    },
+    {
+        "id": 282,
+        "name": "hMailServer",
+        "version": "5.7.3",
+        "build": "3176",
+        "url": "https://github.com/hmailserver/hmailserver/releases/download/hMailServer-5.7.3-b3176/hMailServer-5.7.3-B3176-x64.exe",
+        "visible": true,
+        "stable": false,
+        "date": "2026-12-02",
+        "counter_baseline": 0,
+        "github_baseline": 0
     }
 ]
