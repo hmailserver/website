@@ -4582,5 +4582,13 @@
         "issue_id": 0,
         "comment": "OpenSSL updated to 3.5.10.",
         "date": "2026-12-02 11:17:00"
+    },
+    {
+        "id": 586,
+        "version": "5.7.3",
+        "build": 3177,
+        "issue_id": 0,
+        "comment": "Upgrade PostgreSQL client (libpq) to version 15.20.",
+        "date": "2026-12-03 06:34:00"
     }
 ]
